@@ -9,7 +9,7 @@ const parts = [
   'I assumed it was going through something',
   'and gave it some privacy.',
 ];
-const entry = parts.join(' ');
+const entry = parts.join(' ').trim();
 
 if ([...entry].length > 160) {
   throw new Error('entry exceeds the 160 character cap');
